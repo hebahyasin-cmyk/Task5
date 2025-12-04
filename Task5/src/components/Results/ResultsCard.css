@@ -1,0 +1,62 @@
+/* .results-card{
+    background-color: hsl(201, 86%, 11%);
+    position: relative;
+    z-index: 0;
+}
+
+.behind{
+    background-color: var(--color-primary-lime);
+    position: relative;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -10px;
+} */
+
+.results-card {
+    background-color: hsl(201, 86%, 11%);
+    position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 4px;
+        border-radius: 6px;
+        padding: 24px 16px 
+}
+
+.behind {
+    border-radius: 6px;
+    width: 100%;
+    max-width: 450px;
+    min-height: 220px;
+    height: 50%;
+    position: relative;
+    z-index: 0;
+    background-color: var(--color-primary-lime);
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.content-header {
+    color: var(--color-slate-300);
+    font-size: 16px;
+}
+
+.monthly-repayment-value {
+    font-weight: bold;
+    color: var(--color-primary-lime);
+        font-size: 45px;
+}
+
+.card-division-line{
+    margin: 16px 0px;
+}
+
+.total-value {
+        font-weight: bold;
+            color: var(--color-white);
+            font-size: 24px;
+}

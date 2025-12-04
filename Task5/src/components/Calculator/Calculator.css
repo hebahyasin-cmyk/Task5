@@ -1,0 +1,127 @@
+.calculator-container{
+    background-color: #fff;
+     padding: 32px 24px;
+     display: flex;
+     flex-direction: column;
+     gap: 16px;
+}
+
+.calculator-header{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+.form{
+    display:flex;
+    flex-direction: column;
+    gap:32px;
+}
+
+.form-field{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.form-field-label{
+    color: var(--color-slate-700);
+}
+
+.form-field-input-box{
+    border: 1px solid var(--color-slate-700);
+    display: flex;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 48px;
+    align-items: center;
+}
+
+.form-field-input-unit{
+    font-size: 18px;
+    background-color: var(--color-slate-100);
+    place-content: center;
+    padding: 14px;
+    font-weight: bold;
+    color: var(--color-slate-700);
+}
+
+.form-field input[type="text"]{
+    border: none;
+    width: 100%;
+    outline: none;
+    color: var(--color-slate-900);
+    font-weight: bold;
+    font-size: 18px;
+    padding-left: 16px;
+}
+
+.form-field-container{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+}
+
+.form-field-container .form-field-input-box {
+    flex-direction: row-reverse;
+}
+
+.form-field-radio-box{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-field-radio-box .form-field-input-box{
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+}
+
+.form-field-radio-box .form-field-input-box input[type="radio"]{
+    accent-color: var(--color-primary-lime);
+}
+
+.form-field-input-box:has(input[type="radio"]:checked) {
+    background-color: #ffecd742;
+    border-color: var(--color-primary-lime);
+}
+
+.error-message{
+    color:var(--color-primary-red);
+    font-size: 14px;
+}
+
+.form-field-input-box.error {
+    border: 1px solid var(--color-primary-red);
+    height: 150%;
+    
+
+}
+
+.form-field-input-unit.error{
+    background-color:var(--color-primary-red);
+    color: var(--color-white);
+}
+
+
+@media (min-width:750px) {
+    .form-field-container {
+        flex-direction: row;
+    }
+
+        .calculator-header{
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+.calculator-container {
+    background-color: #fff;
+    padding: 36px 32px;
+    gap: 42px;
+}
+
+}
